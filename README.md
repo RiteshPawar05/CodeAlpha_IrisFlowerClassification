@@ -55,5 +55,5 @@ All models achieved excellent accuracy due to the clean and distinct nature of t
 - Apply cross-validation techniques for more robust model evaluation.
 
 ## Author
-[Your Name]  
+Ritesh Pawar  
 Data Science Intern at CodeAlpha
